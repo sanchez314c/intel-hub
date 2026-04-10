@@ -1,0 +1,47 @@
+{
+  "name": "intel-hub",
+  "version": "1.0.0",
+  "description": "Intel Hub — Systematic Intelligence Gathering Toolset. Autonomous discovery, classification, scoring, and synthesis of current events across AI/tech/finance/geopolitics.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "intelligence",
+    "news",
+    "ai",
+    "data-mining",
+    "web-scraping",
+    "llm",
+    "dashboard"
+  ],
+  "author": "J. Michaels",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sanchez314c/intel-hub"
+  },
+  "homepage": "https://github.com/sanchez314c/intel-hub#readme",
+  "bugs": {
+    "url": "https://github.com/sanchez314c/intel-hub/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "better-sqlite3": "^12.6.2",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
