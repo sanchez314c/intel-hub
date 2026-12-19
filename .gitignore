@@ -85,3 +85,6 @@ temp/
 
 # Archive (keep dir, ignore contents)
 archive/*.tar.gz
+!.env.example
+.venv/
+venv/
