@@ -88,3 +88,7 @@ archive/*.tar.gz
 !.env.example
 .venv/
 venv/
+
+# Local archives, state, and secrets
+*.backup.*
+*.sqlite3-journal
